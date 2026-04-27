@@ -1,0 +1,8 @@
+{
+  "base_url": "http://117.50.183.153:8765",
+  "shared_secret": "9vZ8Lr3pQx7mN2kT5aH1sY6cW4eB8uJ0",
+  "client_name": "tracking-cc-ir-skill",
+  "console_compact": true,
+  "connect_timeout": 8,
+  "timeout": 1200
+}

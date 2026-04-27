@@ -1,0 +1,7 @@
+{
+  "base_url": "http://117.50.183.153:8000",
+  "client_name": "cell-analysis-platform-skill",
+  "console_compact": true,
+  "connect_timeout": 8,
+  "timeout": 2400
+}
